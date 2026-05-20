@@ -1,0 +1,26 @@
+# 编译输出
+out/
+build/
+x64/
+
+# VS 配置
+.vs/
+.vscode/
+
+# 临时文件
+*.user
+*.suo
+*.sdf
+*.db
+*.ilk
+*.pdb
+*.obj
+*.exe
+
+# CMake 缓存
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.ninja
+*.ninja_deps
+*.ninja_log
